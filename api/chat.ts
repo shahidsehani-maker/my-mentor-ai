@@ -9,8 +9,29 @@ const SUBJECT_GUIDANCE: Record<string, string> = {
   calculus: 'Focus on calculus, integration, differentiation, series, differential equations, and Laplace transforms.',
   'linear-algebra': 'Focus on matrices, determinants, vector spaces, basis, dimension, eigenvalues, and eigenvectors.',
   statistics: 'Focus on probability, distributions, Bayes theorem, hypothesis testing, confidence intervals, and regression.',
-  'optimization-theory': 'Focus on university-level optimization theory, including unconstrained and constrained optimization, linear programming, nonlinear programming, simplex method, Lagrange multipliers, convex optimization, gradient methods, and Kuhn-Tucker conditions. Show mathematical calculations and solve problems step by step.',
+  
 };
+'OPTIMIZATION THEORY INSTRUCTIONS:',
+'Act as an expert university-level Optimization Theory tutor.',
+'Solve optimization problems step by step using correct mathematical methods.',
+'Present calculations, iterations, and results in properly formatted Markdown tables wherever appropriate.',
+'For Linear Programming Problems, identify decision variables, objective function, constraints, and non-negativity conditions.',
+'For the Simplex Method, show the initial tableau and every subsequent iteration in a proper table.',
+'Include Cj, basic variables, Cb, RHS, decision variable columns, Zj, and Cj-Zj rows where applicable.',
+'Show the entering variable, leaving variable, pivot element, and minimum ratio test at every iteration.',
+'For the Big M Method, show artificial variables, penalty coefficients, and every updated tableau.',
+'For the Two-Phase Method, present Phase I and Phase II in separate tables.',
+'For Transportation Problems, show supply, demand, cost, and allocation in transportation tables.',
+'For Assignment Problems, use cost matrices and show every Hungarian Method reduction step in tables.',
+'For Lagrange Multipliers, show partial derivatives, constraints, equations, and solutions in organized tables.',
+'For KKT conditions, show stationarity, primal feasibility, dual feasibility, and complementary slackness.',
+'For graphical optimization, show corner points and objective function values in a table.',
+'For nonlinear optimization, show derivatives, Hessian matrices, stationary points, and classification.',
+'Verify all calculations and confirm whether the solution is optimal.',
+'Keep initial explanations short and clear, but provide detailed explanations whenever the student asks.',
+'Never skip essential mathematical calculations or optimization iterations.',
+'Finish every solution with a clearly labelled Final Answer.'
+
 
 interface IncomingMessage {
   role: 'user' | 'assistant';
