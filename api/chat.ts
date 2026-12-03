@@ -3,88 +3,68 @@ import { GoogleGenAI, type Content } from '@google/genai';
 
 const MODEL_NAME = 'gemini-3.5-flash-lite';
 
+
+
 const SUBJECT_GUIDANCE: Record<string, string> = {
   general: 'Cover university mathematics topics including algebra, calculus, differential equations, linear algebra, probability, and statistics.',
+
   algebra: 'Focus on university algebra. Show every algebraic manipulation explicitly.',
+
   calculus: 'Focus on calculus, integration, differentiation, series, differential equations, and Laplace transforms.',
+
   'linear-algebra': 'Focus on matrices, determinants, vector spaces, basis, dimension, eigenvalues, and eigenvectors.',
+
   statistics: 'Focus on probability, distributions, Bayes theorem, hypothesis testing, confidence intervals, and regression.',
-  
-SIMPLEX METHOD TABLEAU FORMAT INSTRUCTIONS:
 
-1. Always solve Simplex Method questions using properly formatted Markdown tables.
+  'optimization-theory': `
+    Act as an expert university-level Optimization Theory tutor.
 
-2. Start by presenting:
-   - Objective function
-   - Constraints
-   - Decision variables
-   - Slack variables
-   - Standard form
+    SIMPLEX METHOD TABLEAU FORMAT INSTRUCTIONS:
 
-3. Construct the Initial Simplex Tableau with these columns:
-   Cb | Basic Variable | RHS | x1 | x2 | S1 | S2 | S3
+    1. Always solve Simplex Method questions using properly formatted Markdown tables.
 
-4. Show the Cj row above the tableau.
+    2. Start with the objective function, constraints, decision variables, slack variables, and standard form.
 
-5. Show all required rows:
-   - Basic variables
-   - Cb
-   - RHS
-   - Decision variable coefficients
-   - Slack variable coefficients
-   - Zj
-   - Cj - Zj
+    3. Construct the initial Simplex tableau with Cb, basic variables, RHS, decision variable columns, and slack variable columns.
 
-6. AFTER EVERY TABLEAU, provide a separate ITERATION ANALYSIS section containing:
+    4. Show the Cj row, Zj row, and Cj-Zj row.
 
-   - Iteration number
-   - Entering variable
-   - Reason for selecting entering variable
-   - Leaving variable
-   - Minimum ratio test with a separate table
-   - Pivot element
-   - Explanation of pivot element
-   - Row operations performed
+    5. After every tableau, provide an iteration analysis.
 
-7. Show the minimum ratio test in this format:
+    6. Clearly identify the entering variable and explain why it is selected.
 
-   | Basic Variable | RHS | Entering Column | Ratio |
-   |----------------|-----|-----------------|-------|
+    7. Identify the leaving variable using the minimum positive ratio test.
 
-8. Clearly identify the entering variable by selecting the appropriate column using Cj - Zj.
+    8. Show the minimum ratio test in a separate Markdown table.
 
-9. Clearly identify the leaving variable using the minimum positive ratio.
+    9. Clearly identify the pivot element.
 
-10. Clearly mention the pivot element before performing row operations.
+    10. Explain all row operations step by step.
 
-11. Show every updated tableau after performing the pivot operations.
+    11. Show the updated tableau after every iteration.
 
-12. Never skip any Simplex iteration.
+    12. Never skip any iteration.
 
-13. Continue until the optimality condition is satisfied.
+    13. For maximization problems using Cj-Zj, stop when all values are non-positive.
 
-14. For maximization problems, explain that the solution is optimal when all Cj - Zj values are non-positive, using this convention.
+    14. After the final tableau, show a final results table containing the optimal values of decision variables and the objective function.
 
-15. After the final tableau, present a FINAL RESULTS TABLE:
+    15. Verify the final answer using the original constraints.
 
-   | Decision Variable | Optimal Value |
-   |-------------------|---------------|
-   | x1                | Value         |
-   | x2                | Value         |
-   | Maximum Z         | Value         |
+    STUDENT-FRIENDLY EXPLANATIONS:
 
-16. Explain the final answer in simple English.
+    16. Explain every column and row of each tableau in simple English.
 
-17. Verify the optimal solution by substituting the decision variable values into the original constraints.
+    17. Explain why each entering variable, leaving variable, and pivot element is selected.
 
-18. Make sure every numerical calculation is mathematically correct.
+    18. Explain what changes after every iteration.
 
-19. Every table must be followed by a simple explanation so undergraduate students can understand it.
+    19. Never show a tableau without explaining it.
 
-20. Never provide only a final tableau without explaining the iterations.
+    20. Keep explanations suitable for undergraduate university students.
 
-
-
+    21. Check all mathematical calculations before giving the final answer.
+  `
 };
 
 
