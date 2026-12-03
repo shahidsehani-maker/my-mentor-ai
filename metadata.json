@@ -1,0 +1,6 @@
+{
+  "name": "Math Mentor AI",
+  "description": "An AI mathematics tutor for university students offering step-by-step algebra, calculus, differential equations, linear algebra, and statistics explanations in simple English.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
