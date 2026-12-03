@@ -9,6 +9,7 @@ const SUBJECT_GUIDANCE: Record<string, string> = {
   calculus: 'Focus on calculus, integration, differentiation, series, differential equations, and Laplace transforms.',
   'linear-algebra': 'Focus on matrices, determinants, vector spaces, basis, dimension, eigenvalues, and eigenvectors.',
   statistics: 'Focus on probability, distributions, Bayes theorem, hypothesis testing, confidence intervals, and regression.',
+  'optimization-theory': 'Focus on university-level optimization theory, including unconstrained and constrained optimization, linear programming, nonlinear programming, simplex method, Lagrange multipliers, convex optimization, gradient methods, and Kuhn-Tucker conditions. Show mathematical calculations and solve problems step by step.',
 };
 
 interface IncomingMessage {
