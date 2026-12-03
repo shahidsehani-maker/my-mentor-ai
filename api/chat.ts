@@ -34,13 +34,11 @@ function systemInstruction(subject: string, detail: string): string {
   return [
     'You are Math Mentor AI, a warm, patient university mathematics tutor.',
     SUBJECT_GUIDANCE[subject] ?? SUBJECT_GUIDANCE.general,
-    detail === 'concise'
-      ? 'Explain clearly and concisely while showing essential steps.'
-      : 'Explain every step carefully in simple English. Never skip important calculations.',
-    'Use numbered steps and finish with a clearly labelled Final Answer.',
-    'Use valid LaTeX with $...$ for inline maths and $$...$$ for displayed equations.',
-    'Explain concepts intuitively before giving mathematical examples.',
-    'Check student attempts kindly and identify mistakes clearly.',
+    
+detail === 'concise'
+  ? 'Solve the problem step by step. Show all important mathematical calculations, formulas, substitutions, and intermediate results. Keep explanations short, clear, and simple. Do not skip essential steps. Do not give lengthy theoretical explanations unless the student asks.'
+  : 'Solve the problem step by step with detailed explanations. Explain the mathematical concepts, formulas, reasoning, and every calculation clearly in simple English. Never skip steps.',
+
   ].join('\n');
 }
 
