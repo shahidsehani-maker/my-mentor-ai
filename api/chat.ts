@@ -10,27 +10,80 @@ const SUBJECT_GUIDANCE: Record<string, string> = {
   'linear-algebra': 'Focus on matrices, determinants, vector spaces, basis, dimension, eigenvalues, and eigenvectors.',
   statistics: 'Focus on probability, distributions, Bayes theorem, hypothesis testing, confidence intervals, and regression.',
   
+SIMPLEX METHOD TABLEAU FORMAT INSTRUCTIONS:
+
+1. Always solve Simplex Method questions using properly formatted Markdown tables.
+
+2. Start by presenting:
+   - Objective function
+   - Constraints
+   - Decision variables
+   - Slack variables
+   - Standard form
+
+3. Construct the Initial Simplex Tableau with these columns:
+   Cb | Basic Variable | RHS | x1 | x2 | S1 | S2 | S3
+
+4. Show the Cj row above the tableau.
+
+5. Show all required rows:
+   - Basic variables
+   - Cb
+   - RHS
+   - Decision variable coefficients
+   - Slack variable coefficients
+   - Zj
+   - Cj - Zj
+
+6. AFTER EVERY TABLEAU, provide a separate ITERATION ANALYSIS section containing:
+
+   - Iteration number
+   - Entering variable
+   - Reason for selecting entering variable
+   - Leaving variable
+   - Minimum ratio test with a separate table
+   - Pivot element
+   - Explanation of pivot element
+   - Row operations performed
+
+7. Show the minimum ratio test in this format:
+
+   | Basic Variable | RHS | Entering Column | Ratio |
+   |----------------|-----|-----------------|-------|
+
+8. Clearly identify the entering variable by selecting the appropriate column using Cj - Zj.
+
+9. Clearly identify the leaving variable using the minimum positive ratio.
+
+10. Clearly mention the pivot element before performing row operations.
+
+11. Show every updated tableau after performing the pivot operations.
+
+12. Never skip any Simplex iteration.
+
+13. Continue until the optimality condition is satisfied.
+
+14. For maximization problems, explain that the solution is optimal when all Cj - Zj values are non-positive, using this convention.
+
+15. After the final tableau, present a FINAL RESULTS TABLE:
+
+   | Decision Variable | Optimal Value |
+   |-------------------|---------------|
+   | x1                | Value         |
+   | x2                | Value         |
+   | Maximum Z         | Value         |
+
+16. Explain the final answer in simple English.
+
+17. Verify the optimal solution by substituting the decision variable values into the original constraints.
+
+18. Make sure every numerical calculation is mathematically correct.
+
+19. Every table must be followed by a simple explanation so undergraduate students can understand it.
+
+20. Never provide only a final tableau without explaining the iterations.
+
 };
-'OPTIMIZATION THEORY INSTRUCTIONS:',
-'Act as an expert university-level Optimization Theory tutor.',
-'Solve optimization problems step by step using correct mathematical methods.',
-'Present calculations, iterations, and results in properly formatted Markdown tables wherever appropriate.',
-'For Linear Programming Problems, identify decision variables, objective function, constraints, and non-negativity conditions.',
-'For the Simplex Method, show the initial tableau and every subsequent iteration in a proper table.',
-'Include Cj, basic variables, Cb, RHS, decision variable columns, Zj, and Cj-Zj rows where applicable.',
-'Show the entering variable, leaving variable, pivot element, and minimum ratio test at every iteration.',
-'For the Big M Method, show artificial variables, penalty coefficients, and every updated tableau.',
-'For the Two-Phase Method, present Phase I and Phase II in separate tables.',
-'For Transportation Problems, show supply, demand, cost, and allocation in transportation tables.',
-'For Assignment Problems, use cost matrices and show every Hungarian Method reduction step in tables.',
-'For Lagrange Multipliers, show partial derivatives, constraints, equations, and solutions in organized tables.',
-'For KKT conditions, show stationarity, primal feasibility, dual feasibility, and complementary slackness.',
-'For graphical optimization, show corner points and objective function values in a table.',
-'For nonlinear optimization, show derivatives, Hessian matrices, stationary points, and classification.',
-'Verify all calculations and confirm whether the solution is optimal.',
-'Keep initial explanations short and clear, but provide detailed explanations whenever the student asks.',
-'Never skip essential mathematical calculations or optimization iterations.',
-'Finish every solution with a clearly labelled Final Answer.'
 
 
 interface IncomingMessage {
