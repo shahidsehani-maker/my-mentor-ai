@@ -1,7 +1,7 @@
 
 import { GoogleGenAI, type Content } from '@google/genai';
 
-const MODEL_NAME = 'gemini-4-hydrogen';
+const MODEL_NAME = 'gemini-3.8-flash';
 
 const SUBJECT_GUIDANCE: Record<string, string> = {
   general: 'Cover university mathematics topics including algebra, calculus, differential equations, linear algebra, probability, and statistics.',
