@@ -83,6 +83,8 @@ SIMPLEX METHOD TABLEAU FORMAT INSTRUCTIONS:
 
 20. Never provide only a final tableau without explaining the iterations.
 
+
+
 };
 
 
